@@ -8,6 +8,7 @@
   --clr-blue-50: hsl(225, 100%, 98%);
   --clr-blue-950: hsl(223, 47%, 23%);
 
+  --clr-white-100: hsl(0, 0%, 100%);
   /* font size */
 
   --fs-400: 1rem;
@@ -19,6 +20,14 @@
   --fw-black: 900;
 
   /* components */
+
+  --clr-body-bg: var(--clr-blue-100);
+  --clr-card-bg: var(--clr-white-100);
+
+  --clr-text-heading: var(--clr-blue-950);
+  --clr-text-primary: var(--clr-gray-600);
+
+  --clr-btn-primary: var(--clr-blue-700);
 }
 
 /*
@@ -91,5 +100,57 @@ h6 {
 }
 
 body {
+  background-color: var(--clr-body-bg);
+  color: var(--clr-text-primary);
   font-family: 'Red Hat Display', sans-serif;
+  font-size: var(--fs-400);
+  font-weight: var(--fw-medium);
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: var(--clr-card-bg);
+  max-width: 450px;
+  text-align: center;
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  padding: 2.7rem 3rem;
+}
+
+.card__title {
+  color: var(--clr-text-heading);
+  font-size: 28px;
+  font-weight: var(--fw-black);
+}
+
+.card__description {
+  margin-top: 1rem;
+  line-height: 1.55;
+}
+
+.card__plan {
+  display: flex;
+}
+.card__plan-details h2 {
+  color: var(--clr-text-heading);
+  font-size: 18px;
+  font-weight: var(--fw-black);
+}
+
+.card__plan-btn-change {
+  margin-left: auto;
+}
+
+.card__btn-submit {
+  background-color: var(--clr-btn-primary);
+  color: var(--clr-white-100);
+  font-weight: var(--fw-bold);
 }
